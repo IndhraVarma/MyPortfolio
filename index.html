@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Video Editor Portfolio</title>
+    <!-- Use the Inter font for a clean, modern look -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Load Tailwind CSS from CDN for styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Header Section -->
+    <!-- Customize the name and navigation links here -->
+    <header class="bg-white shadow-sm py-4">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 flex justify-between items-center">
+            <div class="text-2xl font-bold text-gray-900">
+                Thokala Indhra Varma | Video Editor
+            </div>
+            <nav class="hidden md:flex space-x-6">
+                <a href="#services" class="text-gray-600 hover:text-blue-600 transition duration-300">Services</a>
+                <a href="#projects" class="text-gray-600 hover:text-blue-600 transition duration-300">Projects</a>
+                <a href="#contact" class="text-gray-600 hover:text-blue-600 transition duration-300">Contact</a>
+            </nav>
+            <a href="#" id="hire-me-btn" class="hidden md:inline-flex items-center px-4 py-2 border border-transparent text-sm font-medium rounded-lg text-white bg-blue-600 hover:bg-blue-700 transition duration-300 shadow-md">
+                Hire Me
+            </a>
+            <!-- Mobile Menu Button - You can add JavaScript functionality to this button to show/hide a mobile menu -->
+            <button class="md:hidden text-gray-500 hover:text-gray-700 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-blue-500">
+                <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
+                </svg>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <!-- This section is the main welcome and introduction to your services -->
+    <main class="py-16 md:py-24">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center gap-12">
+            <!-- Hero Text Content -->
+            <div class="md:w-1/2 text-center md:text-left">
+                <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-tight text-gray-900">
+                    Bringing Your <span class="text-blue-600">Stories</span> to Life.
+                </h1>
+                <p class="mt-4 text-base sm:text-lg text-gray-600 max-w-lg mx-auto md:mx-0">
+                    I specialize in creating engaging cinematic edits, dynamic montages, and professional short films. Let's make your vision a reality.
+                </p>
+                <div class="mt-8 flex flex-col sm:flex-row justify-center md:justify-start gap-4">
+                    <a href="#projects" class="px-6 py-3 border border-transparent text-base font-medium rounded-xl text-white bg-blue-600 hover:bg-blue-700 transition duration-300 shadow-lg hover:shadow-xl transform hover:scale-105">
+                        View My Work
+                    </a>
+                    <a href="#contact-details" id="hero-contact-btn" class="px-6 py-3 border border-blue-600 text-base font-medium rounded-xl text-blue-600 bg-white hover:bg-blue-50 transition duration-300 shadow-md">
+                        Get a Quote
+                    </a>
+                </div>
+            </div>
+            <!-- Hero Image -->
+            <!-- The user's image has been added here and styled to fit -->
+            <div class="md:w-1/2">
+                <img src="https://i.postimg.cc/5Nfwvr5q/Whats-App-Image-2025-08-21-at-10-40-18-dd4da77b.jpg" alt="Thokala Indhra Varma" class="w-full h-auto rounded-3xl shadow-xl object-cover" style="height: 600px;">
+            </div>
+        </div>
+    </main>
+
+    <!-- Services Section -->
+    <!-- Describe the different types of video editing you offer here -->
+    <section id="services" class="bg-white py-16 md:py-24">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center">
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-gray-900">
+                    My Core Services
+                </h2>
+                <p class="mt-4 text-base sm:text-lg text-gray-600">
+                    I offer a range of professional editing services to suit your needs.
+                </p>
+            </div>
+            <div class="mt-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Service Card 1: Cinematic Edits -->
+                <div class="bg-gray-100 p-8 rounded-2xl shadow-md transition duration-300 hover:shadow-xl transform hover:-translate-y-1">
+                    <div class="flex justify-center items-center w-12 h-12 bg-blue-600 rounded-full text-white mx-auto">
+                        <!-- Film reel icon using SVG -->
+                        <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 10a3 3 0 11-6 0 3 3 0 016 0z" />
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 13a4 4 0 014-4h.01M16 16a4 4 0 014-4h.01M12 21a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h7z" />
+                        </svg>
+                    </div>
+                    <h3 class="mt-6 text-xl font-bold text-center text-gray-900">Cinematic Edits</h3>
+                    <p class="mt-2 text-gray-600 text-center">
+                        Transform raw footage into a visually stunning, narrative masterpiece with cinematic color grading and sound design.
+                    </p>
+                </div>
+                <!-- Service Card 2: Montages & Highlights -->
+                <div class="bg-gray-100 p-8 rounded-2xl shadow-md transition duration-300 hover:shadow-xl transform hover:-translate-y-1">
+                    <div class="flex justify-center items-center w-12 h-12 bg-blue-600 rounded-full text-white mx-auto">
+                        <!-- Trophy icon using SVG -->
+                        <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c1.333 0 2.614.412 3.733 1.157A8.995 8.005 0 0017 12c0 2.21-1.79 4-4 4s-4-1.79-4-4c0-.756.216-1.472.607-2.115A8.995 8.005 0 0012 8z" />
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 21a9 9 0 100-18 9 9 0 000 18z" />
+                        </svg>
+                    </div>
+                    <h3 class="mt-6 text-xl font-bold text-center text-gray-900">Montages & Highlights</h3>
+                    <p class="mt-2 text-gray-600 text-center">
+                        Craft dynamic and fast-paced videos perfect for game highlights, social media content, and event summaries.
+                    </p>
+                </div>
+                <!-- Service Card 3: Facecam & Vlogs -->
+                <div class="bg-gray-100 p-8 rounded-2xl shadow-md transition duration-300 hover:shadow-xl transform hover:-translate-y-1">
+                    <div class="flex justify-center items-center w-12 h-12 bg-blue-600 rounded-full text-white mx-auto">
+                        <!-- Camera icon using SVG -->
+                        <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 16a2 2 0 01-2-2h12a2 2 0 012 2v2a2 2 0 01-2 2H8a2 2 0 01-2-2v-2z" />
+                        </svg>
+                    </div>
+                    <h3 class="mt-6 text-xl font-bold text-center text-gray-900">Facecam & Vlogs</h3>
+                    <p class="mt-2 text-gray-600 text-center">
+                        Professional editing for YouTube facecam videos, podcasts, and personal vlogs, including cuts, transitions, and audio cleanup.
+                    </p>
+                </div>
+                 <!-- New: Motion Graphics Service Card -->
+                 <div class="bg-gray-100 p-8 rounded-2xl shadow-md transition duration-300 hover:shadow-xl transform hover:-translate-y-1">
+                    <div class="flex justify-center items-center w-12 h-12 bg-blue-600 rounded-full text-white mx-auto">
+                        <!-- Motion graphics icon (a simple play button with a gear) -->
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-6 h-6">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M3 8.25V5.25A2.25 2.25 0 0 1 5.25 3h13.5A2.25 2.25 0 0 1 21 5.25v13.5A2.25 2.25 0 0 1 18.75 21H5.25A2.25 2.25 0 0 1 3 18.75V15.75m.75-7.5h16.5m-16.5 0h16.5m-16.5 0v1.5h16.5v-1.5m0-1.5H3" />
+                        </svg>
+                    </div>
+                    <h3 class="mt-6 text-xl font-bold text-center text-gray-900">Motion Graphics</h3>
+                    <p class="mt-2 text-gray-600 text-center">
+                        Add dynamic text, animated logos, and visual effects to your videos using Adobe After Effects to create professional and engaging content.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- New: My Projects Section -->
+    <!-- This is where you can showcase your work. Update the links and text for each project. -->
+    <section id="projects" class="py-16 md:py-24">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center">
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-gray-900">
+                    My Projects
+                </h2>
+                <p class="mt-4 text-base sm:text-lg text-gray-600">
+                    A selection of my recent work across different genres.
+                </p>
+            </div>
+            <div class="mt-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Project Card 1 -->
+                <div class="bg-white p-6 rounded-2xl shadow-md transition duration-300 hover:shadow-xl transform hover:-translate-y-1">
+                    <img src="https://i.postimg.cc/8zmWCmfX/Screenshot-2025-08-28-121246.png" alt="Project 1 Thumbnail" class="rounded-xl w-full h-auto mb-4">
+                    <h3 class="text-xl font-bold text-gray-900">Motivational Explainer Video</h3>
+                    <!-- Removed the description as requested -->
+                    <a href="https://youtube.com/shorts/eiD9AxRUqMw?feature=share" target="_blank" class="mt-4 inline-block text-blue-600 hover:text-blue-800 font-medium">
+                        Watch on YouTube &rarr;
+                    </a>
+                </div>
+                <!-- Project Card 2 -->
+                <div class="bg-white p-6 rounded-2xl shadow-md transition duration-300 hover:shadow-xl transform hover:-translate-y-1">
+                    <img src="https://i.postimg.cc/4yjy8m79/Screenshot-2025-08-28-121710.png" alt="Project 2 Thumbnail" class="rounded-xl w-full h-auto mb-4">
+                    <h3 class="text-xl font-bold text-gray-900">Brand Promotional Video with Motion Graphics</h3>
+                    <!-- Removed the description as requested -->
+                    <a href="https://youtube.com/shorts/Ped33TQ5s0M?feature=share" target="_blank" class="mt-4 inline-block text-blue-600 hover:text-blue-800 font-medium">
+                        Watch on YouTube &rarr;
+                    </a>
+                </div>
+                <!-- Project Card 3 -->
+                <div class="bg-white p-6 rounded-2xl shadow-md transition duration-300 hover:shadow-xl transform hover:-translate-y-1">
+                    <img src="https://i.postimg.cc/25tsLvPh/Screenshot-2025-08-28-114612.png" alt="Project 3 Thumbnail" class="rounded-xl w-full h-auto mb-4">
+                    <h3 class="text-xl font-bold text-gray-900">Motion Graphics Video on Drake</h3>
+                    <!-- Removed the description as requested -->
+                    <a href="https://youtube.com/shorts/pvXNYFvz4Bw?feature=share" target="_blank" class="mt-4 inline-block text-blue-600 hover:text-blue-800 font-medium">
+                        Watch on YouTube &rarr;
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- New: Contact Details Section (This replaces the pop-up modal) -->
+    <section id="contact-details" class="bg-gray-100 py-16 md:py-24 hidden">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl sm:text-4xl font-extrabold text-gray-900">
+                Contact Me
+            </h2>
+            <div class="mt-8 space-y-4">
+                <p class="text-lg text-gray-600">
+                    <strong class="font-semibold">Email:</strong> indhravarma7@gmail.com
+                </p>
+                <p class="text-lg text-gray-600">
+                    <strong class="font-semibold">Mobile:</strong> +91 93927 93495
+                </p>
+                <p class="text-lg text-gray-600">
+                    <strong class="font-semibold">Location:</strong> Visakhapatnam, Andhra Pradesh, India
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call-to-Action Section -->
+    <section id="contact" class="bg-blue-600 py-16 md:py-24">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl sm:text-4xl font-extrabold text-white leading-tight">
+                Ready to collaborate on your next project?
+            </h2>
+            <p class="mt-4 text-base sm:text-lg text-blue-200">
+                Let's discuss your vision and turn your raw footage into something amazing.
+            </p>
+            <a href="#contact-details" id="cta-contact-btn" class="mt-8 inline-flex items-center px-8 py-4 border border-transparent text-base font-medium rounded-xl text-blue-600 bg-white hover:bg-blue-50 transition duration-300 shadow-lg transform hover:scale-105">
+                Let's Talk
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <!-- Update the copyright name here -->
+    <footer class="bg-gray-800 text-gray-300 py-8">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 text-center text-sm">
+            <p>&copy; 2024 Thokala Indhra Varma. All rights reserved.</p>
+        </div>
+    </footer>
+    
+    <!-- JavaScript to show/hide contact details -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const heroContactBtn = document.getElementById('hero-contact-btn');
+            const ctaContactBtn = document.getElementById('cta-contact-btn');
+            const hireMeBtn = document.getElementById('hire-me-btn');
+            const contactDetails = document.getElementById('contact-details');
+
+            const toggleContactDetails = (e) => {
+                e.preventDefault();
+                contactDetails.classList.toggle('hidden');
+                // Scroll to the contact details section after it's shown
+                if (!contactDetails.classList.contains('hidden')) {
+                    contactDetails.scrollIntoView({ behavior: 'smooth' });
+                }
+            };
+
+            heroContactBtn.addEventListener('click', toggleContactDetails);
+            ctaContactBtn.addEventListener('click', toggleContactDetails);
+            hireMeBtn.addEventListener('click', toggleContactDetails);
+        });
+    </script>
+
+</body>
+</html>
